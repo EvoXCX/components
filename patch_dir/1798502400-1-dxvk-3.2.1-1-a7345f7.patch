@@ -1,0 +1,28 @@
+diff --git a/dxvk/dxvk-3.2.1-1-a7345f7.yml b/dxvk/dxvk-3.2.1-1-a7345f7.yml
+new file mode 100644
+index 0000000..3c9d282
+--- /dev/null
++++ b/dxvk/dxvk-3.2.1-1-a7345f7.yml
+@@ -0,0 +1,10 @@
++Name: dxvk-3.2.1-1-a7345f7
++Provider: doitsujin
++Maintainer: CI
++Channel: unstable
++File:
++- file_name: dxvk-3.2.1-1-a7345f7.tar.gz
++  url: https://github.com/EvoXCX/components/releases/download/dxvk-3.2.1-1-a7345f7/dxvk-3.2.1-1-a7345f7.tar.gz
++  file_checksum: 9ec703bf49778763cea6ca15a2864e88
++  file_size: 31428085
++  rename: dxvk-3.2.1-1-a7345f7.tar.gz
+diff --git a/input_files/14-dxvk.yml b/input_files/14-dxvk.yml
+index 776f938..3b3117e 100644
+--- a/input_files/14-dxvk.yml
++++ b/input_files/14-dxvk.yml
+@@ -1,3 +1,7 @@
++dxvk-3.2.1-1-a7345f7:
++  Category: dxvk
++  Channel: unstable
++  Date: '1798540920'
+ dxvk-3.2.1:
+   Category: dxvk
+   Channel: stable
