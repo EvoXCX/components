@@ -1,0 +1,10 @@
+Name: dxvk-3.2.1-1-a7345f7
+Provider: doitsujin
+Maintainer: CI
+Channel: unstable
+File:
+- file_name: dxvk-3.2.1-1-a7345f7.tar.gz
+  url: https://github.com/EvoXCX/components/releases/download/dxvk-3.2.1-1-a7345f7/dxvk-3.2.1-1-a7345f7.tar.gz
+  file_checksum: 9ec703bf49778763cea6ca15a2864e88
+  file_size: 31428085
+  rename: dxvk-3.2.1-1-a7345f7.tar.gz
